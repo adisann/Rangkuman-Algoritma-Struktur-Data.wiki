@@ -69,7 +69,7 @@ def binary_search(lists,item):
   high = len(lists)-1
 
   while low<=high:
-    mid = (low+high)/2
+    mid = int((low+high)/2)
     guess = lists[mid]
 
     if guess == item:
